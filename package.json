@@ -29,7 +29,7 @@
   },
   "homepage": "https://github.com/holepunchto/bare-string-decoder#readme",
   "dependencies": {
-    "text-decoder": "^1.2.3"
+    "bare-encoding": "^1.1.0"
   },
   "devDependencies": {
     "bare-buffer": "^3.2.0",
